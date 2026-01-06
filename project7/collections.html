@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Collections - ChickenCraft</title>
+    <link rel="stylesheet" href="styles/global.css">
+    <link rel="stylesheet" href="styles/collections.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="main-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <h2>ChickenCraft</h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="recipes.html">Recipes</a></li>
+                <li><a href="collections.html" class="active">Collections</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Persistent CTA -->
+    <div class="persistent-cta">
+        <button class="cta-button pulse">
+            <span>📞 Call Chef</span>
+        </button>
+    </div>
+
+    <!-- Section 1: Collection Hero Band -->
+    <section class="collection-hero" id="hero">
+        <div class="hero-background layered-fade">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <h1>Curated Recipe Collections</h1>
+                <p>Thoughtfully organized recipes for every cooking adventure and culinary journey</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Collection Overview Grid -->
+    <section class="overview-section" id="overview">
+        <div class="container">
+            <h2 class="section-title">Featured Collections</h2>
+            <div class="collection-grid">
+                <div class="collection-card large stagger-reveal-1">
+                    <div class="card-image">
+                        <img src="https://images.pexels.com/photos/1633525/pexels-photo-1633525.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Quick Weeknight Meals">
+                    </div>
+                    <div class="card-content">
+                        <h3>Quick Weeknight Meals</h3>
+                        <p>Fast, delicious chicken recipes perfect for busy evenings</p>
+                        <div class="card-stats">
+                            <span>12 recipes</span>
+                            <span>15-30 mins</span>
+                        </div>
+                    </div>
+                    <div class="card-overlay">
+                        <button class="explore-btn">Explore Collection</button>
+                    </div>
+                </div>
+
+                <div class="collection-card stagger-reveal-2">
+                    <div class="card-image">
+                        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=400" alt="International Flavors">
+                    </div>
+                    <div class="card-content">
+                        <h3>International Flavors</h3>
+                        <p>Global chicken dishes from around the world</p>
+                        <div class="card-stats">
+                            <span>18 recipes</span>
+                            <span>Various times</span>
+                        </div>
+                    </div>
+                    <div class="card-overlay">
+                        <button class="explore-btn">Explore Collection</button>
+                    </div>
+                </div>
+
+                <div class="collection-card stagger-reveal-3">
+                    <div class="card-image">
+                        <img src="https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Healthy & Light">
+                    </div>
+                    <div class="card-content">
+                        <h3>Healthy & Light</h3>
+                        <p>Nutritious chicken recipes for wellness-focused cooking</p>
+                        <div class="card-stats">
+                            <span>15 recipes</span>
+                            <span>Under 400 cal</span>
+                        </div>
+                    </div>
+                    <div class="card-overlay">
+                        <button class="explore-btn">Explore Collection</button>
+                    </div>
+                </div>
+
+                <div class="collection-card stagger-reveal-4">
+                    <div class="card-image">
+                        <img src="https://images.pexels.com/photos/2338407/pexels-photo-2338407.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Sunday Roasts">
+                    </div>
+                    <div class="card-content">
+                        <h3>Sunday Roasts</h3>
+                        <p>Traditional and modern roasted chicken recipes</p>
+                        <div class="card-stats">
+                            <span>8 recipes</span>
+                            <span>1-3 hours</span>
+                        </div>
+                    </div>
+                    <div class="card-overlay">
+                        <button class="explore-btn">Explore Collection</button>
+                    </div>
+                </div>
+            </div>
+            <div class="overview-cta">
+                <button class="secondary-button">View All Collections</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Themed Recipe Rows -->
+    <section class="themed-section" id="themed">
+        <div class="container">
+            <div class="themed-row">
+                <h3 class="row-title">Comfort Food Classics</h3>
+                <div class="recipe-row alternating-slide-1">
+                    <div class="recipe-card-horizontal">
+                        <div class="card-image">
+                            <img src="https://images.pexels.com/photos/1640772/pexels-photo-1640772.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Chicken Pot Pie">
+                        </div>
+                        <div class="card-content">
+                            <h4>Classic Chicken Pot Pie</h4>
+                            <p>Flaky crust filled with tender chicken and vegetables</p>
+                            <span class="cook-time">75 mins</span>
+                        </div>
+                    </div>
+                    <div class="recipe-card-horizontal">
+                        <div class="card-image">
+                            <img src="https://images.pexels.com/photos/1640774/pexels-photo-1640774.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Chicken Noodle Soup">
+                        </div>
+                        <div class="card-content">
+                            <h4>Homestyle Chicken Soup</h4>
+                            <p>Warming soup with tender chicken and fresh herbs</p>
+                            <span class="cook-time">45 mins</span>
+                        </div>
+                    </div>
+                    <div class="recipe-card-horizontal">
+                        <div class="card-image">
+                            <img src="https://images.pexels.com/photos/1640775/pexels-photo-1640775.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Chicken Casserole">
+                        </div>
+                        <div class="card-content">
+                            <h4>Creamy Chicken Casserole</h4>
+                            <p>One-dish comfort meal perfect for families</p>
+                            <span class="cook-time">60 mins</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="row-cta">
+                    <button class="accent-button">View Comfort Collection</button>
+                </div>
+            </div>
+
+            <div class="themed-row">
+                <h3 class="row-title">Grilling Masters</h3>
+                <div class="recipe-row alternating-slide-2">
+                    <div class="recipe-card-horizontal">
+                        <div class="card-image">
+                            <img src="https://images.pexels.com/photos/1633525/pexels-photo-1633525.jpeg?auto=compress&cs=tinysrgb&w=300" alt="BBQ Chicken">
+                        </div>
+                        <div class="card-content">
+                            <h4>Smoky BBQ Chicken</h4>
+                            <p>Perfectly grilled with homemade BBQ sauce</p>
+                            <span class="cook-time">35 mins</span>
+                        </div>
+                    </div>
+                    <div class="recipe-card-horizontal">
+                        <div class="card-image">
+                            <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Teriyaki Chicken">
+                        </div>
+                        <div class="card-content">
+                            <h4>Teriyaki Grilled Chicken</h4>
+                            <p>Sweet and savory Japanese-inspired flavors</p>
+                            <span class="cook-time">30 mins</span>
+                        </div>
+                    </div>
+                    <div class="recipe-card-horizontal">
+                        <div class="card-image">
+                            <img src="https://images.pexels.com/photos/2338407/pexels-photo-2338407.jpeg?auto=compress&cs=tinysrgb&w=300" alt="Herb Grilled Chicken">
+                        </div>
+                        <div class="card-content">
+                            <h4>Mediterranean Herb Chicken</h4>
+                            <p>Fresh herbs and olive oil create amazing flavors</p>
+                            <span class="cook-time">25 mins</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="row-cta">
+                    <button class="accent-button">View Grilling Collection</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Comparison Panels -->
+    <section class="comparison-section" id="comparison">
+        <div class="container">
+            <h2 class="section-title">Compare Cooking Methods</h2>
+            <div class="comparison-panels synchronized-reveal">
+                <div class="comparison-panel">
+                    <div class="panel-header">
+                        <h3>Grilling</h3>
+                        <div class="panel-icon">🔥</div>
+                    </div>
+                    <div class="panel-content">
+                        <ul class="comparison-list">
+                            <li>Quick cooking time</li>
+                            <li>Smoky flavor</li>
+                            <li>Crispy exterior</li>
+                            <li>Outdoor cooking</li>
+                            <li>Great for summer</li>
+                        </ul>
+                        <div class="panel-stats">
+                            <span>Average: 20-30 mins</span>
+                            <span>Difficulty: Easy</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="comparison-panel">
+                    <div class="panel-header">
+                        <h3>Roasting</h3>
+                        <div class="panel-icon">🏠</div>
+                    </div>
+                    <div class="panel-content">
+                        <ul class="comparison-list">
+                            <li>Even cooking</li>
+                            <li>Hands-off method</li>
+                            <li>Perfect for whole birds</li>
+                            <li>Indoor convenience</li>
+                            <li>Great for meal prep</li>
+                        </ul>
+                        <div class="panel-stats">
+                            <span>Average: 60-90 mins</span>
+                            <span>Difficulty: Medium</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="comparison-cta">
+                <button class="primary-button subtle-motion">Compare All Methods</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Visual Divider Gallery -->
+    <section class="gallery-section" id="gallery">
+        <div class="container">
+            <h2 class="section-title">Recipe Gallery</h2>
+            <div class="gallery-strip fade-in">
+                <div class="gallery-item">
+                    <img src="https://images.pexels.com/photos/1633525/pexels-photo-1633525.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Grilled chicken">
+                    <div class="gallery-overlay">
+                        <span>Perfect Grill Marks</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Curry chicken">
+                    <div class="gallery-overlay">
+                        <span>Rich Curry Sauce</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.pexels.com/photos/2338407/pexels-photo-2338407.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Roasted chicken">
+                    <div class="gallery-overlay">
+                        <span>Golden Roasted</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Chicken salad">
+                    <div class="gallery-overlay">
+                        <span>Fresh & Healthy</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.pexels.com/photos/1640772/pexels-photo-1640772.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Comfort food">
+                    <div class="gallery-overlay">
+                        <span>Comfort Classic</span>
+                    </div>
+                </div>
+            </div>
+            <div class="gallery-overlay-cta">
+                <button class="overlay-button pulse-slow">Explore Gallery</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ChickenCraft</h3>
+                    <p>Mastering chicken recipes since 2020</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="recipes.html">All Recipes</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <p>Join our cooking community</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/global.js"></script>
+    <script src="js/collections.js"></script>
+</body>
+</html>

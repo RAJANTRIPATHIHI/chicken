@@ -1,0 +1,487 @@
+/* Contact Page Specific Styles */
+
+/* Section 1: Call Emphasis Header */
+.contact-header {
+    background: linear-gradient(135deg, var(--primary-50) 0%, var(--accent-50) 100%);
+    padding: var(--space-16) 0;
+    margin-top: 70px;
+    text-align: center;
+}
+
+.header-content {
+    max-width: 800px;
+    margin: 0 auto;
+    opacity: 0;
+    animation: scaleIn 1s ease forwards;
+}
+
+.header-content h1 {
+    color: var(--neutral-800);
+    margin-bottom: var(--space-4);
+    font-size: clamp(2.5rem, 5vw, 3.5rem);
+}
+
+.header-content > p {
+    color: var(--neutral-600);
+    font-size: 1.25rem;
+    margin-bottom: var(--space-8);
+    line-height: 1.6;
+}
+
+.primary-contact {
+    animation: breathing 8s infinite;
+}
+
+.contact-highlight {
+    background: white;
+    padding: var(--space-8);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-xl);
+    display: flex;
+    align-items: center;
+    gap: var(--space-6);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.contact-icon {
+    font-size: 3rem;
+    background: linear-gradient(135deg, var(--primary-500), var(--accent-500));
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.contact-info {
+    text-align: left;
+}
+
+.contact-info h2 {
+    color: var(--neutral-800);
+    margin-bottom: var(--space-2);
+    font-size: 1.75rem;
+}
+
+.phone-number {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--primary-600);
+    margin-bottom: var(--space-2);
+    font-family: 'Playfair Display', serif;
+}
+
+.availability {
+    color: var(--neutral-600);
+    font-size: 1rem;
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .contact-highlight {
+        flex-direction: column;
+        text-align: center;
+        padding: var(--space-6);
+    }
+    
+    .contact-info {
+        text-align: center;
+    }
+    
+    .phone-number {
+        font-size: 1.5rem;
+    }
+}
+
+/* Section 2: Contact Options Grid */
+.options-section {
+    background: linear-gradient(135deg, var(--neutral-50) 0%, var(--secondary-50) 100%);
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--space-6);
+}
+
+.contact-card {
+    background: white;
+    padding: var(--space-6);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    text-align: center;
+    transition: all 0.3s ease;
+    opacity: 0;
+    transform: translateY(30px);
+    animation: staggerFade 0.8s ease forwards;
+}
+
+.contact-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-xl);
+}
+
+.stagger-fade-1 { animation-delay: 0.1s; }
+.stagger-fade-2 { animation-delay: 0.2s; }
+.stagger-fade-3 { animation-delay: 0.3s; }
+.stagger-fade-4 { animation-delay: 0.4s; }
+
+.card-icon {
+    font-size: 2.5rem;
+    margin-bottom: var(--space-4);
+    display: block;
+}
+
+.contact-card h3 {
+    color: var(--neutral-800);
+    margin-bottom: var(--space-3);
+    font-size: 1.5rem;
+}
+
+.contact-card p {
+    color: var(--neutral-600);
+    margin-bottom: var(--space-4);
+    line-height: 1.5;
+}
+
+.card-cta {
+    margin-top: auto;
+}
+
+.card-button {
+    background: var(--primary-100);
+    color: var(--primary-700);
+    border: 2px solid var(--primary-300);
+    padding: var(--space-2) var(--space-4);
+    border-radius: var(--radius-md);
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    width: 100%;
+}
+
+.card-button:hover {
+    background: var(--primary-200);
+    border-color: var(--primary-400);
+    transform: translateY(-1px);
+}
+
+@keyframes staggerFade {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Section 3: Inquiry Form Area */
+.form-section {
+    background: white;
+}
+
+.form-container {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.form-header {
+    text-align: center;
+    margin-bottom: var(--space-8);
+    opacity: 0;
+    animation: sequentialReveal 0.8s ease forwards;
+}
+
+.form-header h2 {
+    color: var(--neutral-800);
+    margin-bottom: var(--space-3);
+}
+
+.form-header p {
+    color: var(--neutral-600);
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.contact-form {
+    background: var(--neutral-50);
+    padding: var(--space-8);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-4);
+    margin-bottom: var(--space-4);
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    opacity: 0;
+    animation: sequentialReveal 0.8s ease forwards;
+}
+
+.sequential-reveal-1 { animation-delay: 0.1s; }
+.sequential-reveal-2 { animation-delay: 0.2s; }
+.sequential-reveal-3 { animation-delay: 0.3s; }
+.sequential-reveal-4 { animation-delay: 0.4s; }
+.sequential-reveal-5 { animation-delay: 0.5s; }
+.sequential-reveal-6 { animation-delay: 0.6s; }
+
+.form-group label {
+    font-weight: 500;
+    color: var(--neutral-700);
+    font-size: 0.95rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    padding: var(--space-3);
+    border: 2px solid var(--neutral-300);
+    border-radius: var(--radius-md);
+    font-size: 1rem;
+    transition: all 0.2s ease;
+    background: white;
+}
+
+.form-group input:hover,
+.form-group select:hover,
+.form-group textarea:hover {
+    border-color: var(--primary-300);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--primary-500);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(242, 128, 11, 0.1);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+    font-family: inherit;
+}
+
+.form-submit {
+    text-align: center;
+    opacity: 0;
+    animation: sequentialReveal 0.8s ease forwards;
+}
+
+.submit-button {
+    background: linear-gradient(135deg, var(--primary-500), var(--accent-500));
+    color: white;
+    border: none;
+    padding: var(--space-3) var(--space-8);
+    border-radius: var(--radius-lg);
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: var(--shadow-md);
+}
+
+.submit-button:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+}
+
+.form-note {
+    margin-top: var(--space-3);
+    color: var(--neutral-500);
+    font-size: 0.9rem;
+}
+
+@keyframes sequentialReveal {
+    to {
+        opacity: 1;
+    }
+}
+
+@media (max-width: 768px) {
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: var(--space-3);
+    }
+    
+    .form-container {
+        padding: 0 var(--space-2);
+    }
+    
+    .contact-form {
+        padding: var(--space-6);
+    }
+}
+
+/* Section 4: Availability & Response Strip */
+.availability-section {
+    background: linear-gradient(135deg, var(--secondary-100) 0%, var(--primary-100) 100%);
+    padding: var(--space-8) 0;
+}
+
+.availability-strip {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--space-6);
+    margin-bottom: var(--space-6);
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeUp 0.8s ease forwards;
+}
+
+.availability-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    background: white;
+    padding: var(--space-4);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    transition: all 0.2s ease;
+}
+
+.availability-item:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.availability-icon {
+    font-size: 2rem;
+    background: var(--primary-100);
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.availability-info h4 {
+    color: var(--neutral-800);
+    margin-bottom: var(--space-1);
+    font-size: 1.1rem;
+}
+
+.availability-info p {
+    color: var(--neutral-600);
+    font-size: 0.95rem;
+    line-height: 1.4;
+    margin: 0;
+}
+
+.availability-cta {
+    text-align: center;
+}
+
+.minimal-button {
+    background: transparent;
+    color: var(--neutral-600);
+    border: 1px solid var(--neutral-400);
+    padding: var(--space-2) var(--space-4);
+    border-radius: var(--radius-md);
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.minimal-button:hover {
+    background: var(--neutral-100);
+    color: var(--neutral-700);
+}
+
+@media (max-width: 768px) {
+    .availability-item {
+        flex-direction: column;
+        text-align: center;
+        gap: var(--space-3);
+    }
+}
+
+/* Section 5: Trust & Utility Footer */
+.trust-section {
+    background: white;
+    padding: var(--space-12) 0;
+}
+
+.trust-content {
+    text-align: center;
+    opacity: 0;
+    animation: fadeIn 1s ease forwards;
+}
+
+.trust-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: var(--space-6);
+    margin-bottom: var(--space-8);
+}
+
+.stat-item {
+    padding: var(--space-4);
+}
+
+.stat-number {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--primary-600);
+    font-family: 'Playfair Display', serif;
+    margin-bottom: var(--space-2);
+}
+
+.stat-label {
+    color: var(--neutral-600);
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.trust-message {
+    max-width: 600px;
+    margin: 0 auto var(--space-8);
+}
+
+.trust-message h3 {
+    color: var(--neutral-800);
+    margin-bottom: var(--space-4);
+    font-size: 1.75rem;
+}
+
+.trust-message p {
+    color: var(--neutral-600);
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.trust-cta {
+    margin-top: var(--space-6);
+}
+
+.lowest-priority-button {
+    background: var(--neutral-100);
+    color: var(--neutral-600);
+    border: 1px solid var(--neutral-300);
+    padding: var(--space-2) var(--space-4);
+    border-radius: var(--radius-md);
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.lowest-priority-button:hover {
+    background: var(--neutral-200);
+    color: var(--neutral-700);
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}

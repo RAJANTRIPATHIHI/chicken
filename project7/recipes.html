@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chicken Recipes - ChickenCraft</title>
+    <link rel="stylesheet" href="styles/global.css">
+    <link rel="stylesheet" href="styles/recipes.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="main-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <h2>ChickenCraft</h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="recipes.html" class="active">Recipes</a></li>
+                <li><a href="collections.html">Collections</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Persistent CTA -->
+    <div class="persistent-cta reduced">
+        <button class="cta-button">
+            <span>📞 Call Chef</span>
+        </button>
+    </div>
+
+    <!-- Section 1: Listing Header Band -->
+    <section class="listing-header" id="header">
+        <div class="header-background">
+            <div class="header-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="header-content crossfade">
+                <h1>Chicken Recipe Collection</h1>
+                <p>Discover over 50 carefully crafted chicken recipes for every occasion</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Filter Control Rail -->
+    <section class="filter-section" id="filters">
+        <div class="container">
+            <div class="filter-rail slide-in">
+                <div class="filter-header">
+                    <h3>Filter Recipes</h3>
+                    <button class="filter-toggle">☰</button>
+                </div>
+                <div class="filter-controls">
+                    <div class="filter-group">
+                        <label>Cooking Time</label>
+                        <select class="filter-select">
+                            <option value="">Any time</option>
+                            <option value="quick">Under 30 mins</option>
+                            <option value="medium">30-60 mins</option>
+                            <option value="long">Over 1 hour</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label>Difficulty</label>
+                        <select class="filter-select">
+                            <option value="">Any level</option>
+                            <option value="easy">Easy</option>
+                            <option value="medium">Medium</option>
+                            <option value="hard">Advanced</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label>Style</label>
+                        <select class="filter-select">
+                            <option value="">All styles</option>
+                            <option value="grilled">Grilled</option>
+                            <option value="roasted">Roasted</option>
+                            <option value="fried">Fried</option>
+                            <option value="curry">Curry</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="rail-cta">
+                    <button class="mini-button">Apply Filters</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Recipe Grid -->
+    <section class="recipe-grid-section" id="grid">
+        <div class="container">
+            <div class="recipe-grid">
+                <div class="recipe-card-large stagger-fade-1">
+                    <div class="card-image">
+                        <img src="https://images.pexels.com/photos/1633525/pexels-photo-1633525.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Perfect Grilled Chicken">
+                        <div class="card-overlay">
+                            <button class="view-recipe">View Recipe</button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Perfect Grilled Chicken</h3>
+                        <p>Juicy, flavorful chicken with perfectly crispy skin and aromatic herbs</p>
+                        <div class="card-meta">
+                            <span class="time">25 mins</span>
+                            <span class="difficulty">Easy</span>
+                            <span class="rating">★★★★★</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recipe-card-large stagger-fade-2">
+                    <div class="card-image">
+                        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Aromatic Chicken Curry">
+                        <div class="card-overlay">
+                            <button class="view-recipe">View Recipe</button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Aromatic Chicken Curry</h3>
+                        <p>Rich, creamy curry with tender chicken and authentic spice blend</p>
+                        <div class="card-meta">
+                            <span class="time">45 mins</span>
+                            <span class="difficulty">Medium</span>
+                            <span class="rating">★★★★☆</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recipe-card-large stagger-fade-3">
+                    <div class="card-image">
+                        <img src="https://images.pexels.com/photos/2338407/pexels-photo-2338407.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Classic Roasted Chicken">
+                        <div class="card-overlay">
+                            <button class="view-recipe">View Recipe</button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Classic Roasted Chicken</h3>
+                        <p>Traditional whole roasted chicken with herbs and vegetables</p>
+                        <div class="card-meta">
+                            <span class="time">90 mins</span>
+                            <span class="difficulty">Medium</span>
+                            <span class="rating">★★★★★</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recipe-card-large stagger-fade-4">
+                    <div class="card-image">
+                        <img src="https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Fresh Chicken Salad">
+                        <div class="card-overlay">
+                            <button class="view-recipe">View Recipe</button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Fresh Chicken Salad</h3>
+                        <p>Light, healthy salad with grilled chicken and seasonal vegetables</p>
+                        <div class="card-meta">
+                            <span class="time">15 mins</span>
+                            <span class="difficulty">Easy</span>
+                            <span class="rating">★★★★☆</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recipe-card-large stagger-fade-5">
+                    <div class="card-image">
+                        <img src="https://images.pexels.com/photos/1640772/pexels-photo-1640772.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Comfort Chicken Stew">
+                        <div class="card-overlay">
+                            <button class="view-recipe">View Recipe</button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Comfort Chicken Stew</h3>
+                        <p>Hearty, warming stew perfect for cold days</p>
+                        <div class="card-meta">
+                            <span class="time">60 mins</span>
+                            <span class="difficulty">Easy</span>
+                            <span class="rating">★★★★★</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recipe-card-large stagger-fade-6">
+                    <div class="card-image">
+                        <img src="https://images.pexels.com/photos/1640774/pexels-photo-1640774.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Quick Chicken Stir-fry">
+                        <div class="card-overlay">
+                            <button class="view-recipe">View Recipe</button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Quick Chicken Stir-fry</h3>
+                        <p>Fast, flavorful stir-fry with fresh vegetables</p>
+                        <div class="card-meta">
+                            <span class="time">20 mins</span>
+                            <span class="difficulty">Easy</span>
+                            <span class="rating">★★★★☆</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid-cta">
+                <button class="secondary-button">Load More Recipes</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Quick Selection Strip -->
+    <section class="quick-selection" id="quick">
+        <div class="container">
+            <h3>Quick Recipe Finder</h3>
+            <div class="selection-strip fade-up">
+                <div class="quick-card">
+                    <span class="quick-icon">🔥</span>
+                    <span>Spicy</span>
+                </div>
+                <div class="quick-card">
+                    <span class="quick-icon">⚡</span>
+                    <span>Quick</span>
+                </div>
+                <div class="quick-card">
+                    <span class="quick-icon">🥗</span>
+                    <span>Healthy</span>
+                </div>
+                <div class="quick-card">
+                    <span class="quick-icon">👨‍👩‍👧‍👦</span>
+                    <span>Family</span>
+                </div>
+                <div class="quick-card">
+                    <span class="quick-icon">🎉</span>
+                    <span>Party</span>
+                </div>
+            </div>
+            <div class="strip-cta">
+                <button class="inline-button">Browse by Tag</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Discovery Prompt Zone -->
+    <section class="discovery-section" id="discovery">
+        <div class="container">
+            <div class="discovery-content opacity-reveal">
+                <h2>Can't Find What You're Looking For?</h2>
+                <p>Our culinary experts are here to help you discover the perfect chicken recipe for any occasion.</p>
+                <div class="discovery-cta">
+                    <button class="primary-button slow-animation">Get Personal Recommendations</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ChickenCraft</h3>
+                    <p>Mastering chicken recipes since 2020</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="collections.html">Collections</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <p>Join our cooking community</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/global.js"></script>
+    <script src="js/recipes.js"></script>
+</body>
+</html>

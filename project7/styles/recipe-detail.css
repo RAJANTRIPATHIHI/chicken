@@ -1,0 +1,429 @@
+/* Recipe Detail Page Specific Styles */
+
+/* Section 1: Visual Recipe Header */
+.recipe-header {
+    position: relative;
+    height: 60vh;
+    min-height: 500px;
+    margin-top: 70px;
+    overflow: hidden;
+}
+
+.header-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    opacity: 0;
+    animation: scaleIn 1.2s ease forwards;
+}
+
+.header-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.header-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, 
+        rgba(0, 0, 0, 0.4) 0%, 
+        rgba(0, 0, 0, 0.2) 50%, 
+        rgba(0, 0, 0, 0.6) 100%);
+    z-index: 2;
+}
+
+.header-utilities {
+    position: absolute;
+    top: var(--space-4);
+    right: var(--space-4);
+    display: flex;
+    gap: var(--space-2);
+    z-index: 3;
+}
+
+.utility-btn {
+    background: rgba(255, 255, 255, 0.9);
+    border: none;
+    padding: var(--space-2) var(--space-3);
+    border-radius: var(--radius-md);
+    font-size: 0.9rem;
+    cursor: pointer;
+    backdrop-filter: blur(10px);
+    transition: all 0.2s ease;
+}
+
+.utility-btn:hover {
+    background: white;
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-md);
+}
+
+.header-content {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 3;
+    color: white;
+    padding: var(--space-8) 0;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+}
+
+.recipe-title {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    margin-bottom: var(--space-3);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.recipe-description {
+    font-size: 1.25rem;
+    margin-bottom: var(--space-6);
+    max-width: 600px;
+    line-height: 1.6;
+    opacity: 0.95;
+}
+
+.header-cta {
+    margin-top: var(--space-4);
+}
+
+@media (max-width: 768px) {
+    .recipe-header {
+        height: 50vh;
+        min-height: 400px;
+    }
+    
+    .header-utilities {
+        top: var(--space-2);
+        right: var(--space-2);
+        gap: var(--space-1);
+    }
+    
+    .utility-btn {
+        padding: var(--space-1) var(--space-2);
+        font-size: 0.8rem;
+    }
+}
+
+/* Section 2: Recipe Meta Panel */
+.meta-section {
+    background: white;
+    padding: var(--space-8) 0;
+    border-bottom: 1px solid var(--neutral-200);
+}
+
+.meta-panel {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--space-6);
+    background: var(--neutral-50);
+    padding: var(--space-6);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeSlide 0.8s ease forwards;
+}
+
+.meta-column {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+}
+
+.meta-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--space-2) 0;
+    border-bottom: 1px solid var(--neutral-200);
+}
+
+.meta-item:last-child {
+    border-bottom: none;
+}
+
+.meta-label {
+    font-weight: 500;
+    color: var(--neutral-600);
+    font-size: 0.95rem;
+}
+
+.meta-value {
+    font-weight: 600;
+    color: var(--neutral-800);
+    font-size: 1rem;
+}
+
+.meta-cta {
+    grid-column: 1 / -1;
+    text-align: center;
+    margin-top: var(--space-4);
+}
+
+@keyframes fadeSlide {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+    .meta-panel {
+        grid-template-columns: 1fr;
+        gap: var(--space-4);
+    }
+}
+
+/* Section 3: Ingredient Breakdown */
+.ingredients-section {
+    background: linear-gradient(135deg, var(--primary-50) 0%, var(--neutral-50) 100%);
+}
+
+.ingredient-groups {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--space-6);
+    margin-bottom: var(--space-8);
+}
+
+.ingredient-group {
+    background: white;
+    padding: var(--space-6);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    opacity: 0;
+    transform: translateY(30px);
+    animation: staggerReveal 0.8s ease forwards;
+}
+
+.stagger-reveal-1 { animation-delay: 0.1s; }
+.stagger-reveal-2 { animation-delay: 0.2s; }
+
+.ingredient-group h3 {
+    color: var(--neutral-800);
+    margin-bottom: var(--space-4);
+    font-size: 1.5rem;
+    border-bottom: 2px solid var(--primary-200);
+    padding-bottom: var(--space-2);
+}
+
+.ingredient-list {
+    list-style: none;
+}
+
+.ingredient-item {
+    display: flex;
+    gap: var(--space-3);
+    padding: var(--space-2) 0;
+    border-bottom: 1px solid var(--neutral-100);
+    transition: all 0.2s ease;
+}
+
+.ingredient-item:hover {
+    background: var(--primary-50);
+    margin: 0 calc(-1 * var(--space-2));
+    padding-left: var(--space-2);
+    padding-right: var(--space-2);
+    border-radius: var(--radius-sm);
+}
+
+.ingredient-item:last-child {
+    border-bottom: none;
+}
+
+.amount {
+    font-weight: 600;
+    color: var(--primary-600);
+    min-width: 60px;
+    flex-shrink: 0;
+}
+
+.ingredient {
+    color: var(--neutral-700);
+    line-height: 1.4;
+}
+
+.ingredients-cta {
+    text-align: center;
+}
+
+@keyframes staggerReveal {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Section 4: Cooking Steps Flow */
+.steps-section {
+    background: white;
+}
+
+.steps-flow {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+    margin-bottom: var(--space-8);
+}
+
+.step-card {
+    display: flex;
+    gap: var(--space-4);
+    background: var(--neutral-50);
+    padding: var(--space-6);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    border-left: 4px solid var(--primary-300);
+    opacity: 0;
+    transform: translateX(-30px);
+    animation: scrollReveal 0.8s ease forwards;
+    transition: all 0.3s ease;
+}
+
+.step-card:hover {
+    background: var(--primary-50);
+    border-left-color: var(--primary-500);
+    transform: translateX(8px);
+    box-shadow: var(--shadow-md);
+}
+
+.step-card:nth-child(1) { animation-delay: 0.1s; }
+.step-card:nth-child(2) { animation-delay: 0.2s; }
+.step-card:nth-child(3) { animation-delay: 0.3s; }
+.step-card:nth-child(4) { animation-delay: 0.4s; }
+.step-card:nth-child(5) { animation-delay: 0.5s; }
+
+.step-number {
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, var(--primary-500), var(--accent-500));
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    font-weight: 700;
+    flex-shrink: 0;
+    box-shadow: var(--shadow-md);
+}
+
+.step-content {
+    flex: 1;
+}
+
+.step-content h3 {
+    color: var(--neutral-800);
+    margin-bottom: var(--space-2);
+    font-size: 1.25rem;
+}
+
+.step-content p {
+    color: var(--neutral-600);
+    line-height: 1.6;
+    margin-bottom: var(--space-3);
+}
+
+.step-tip {
+    background: var(--warning-50);
+    border: 1px solid var(--warning-200);
+    padding: var(--space-3);
+    border-radius: var(--radius-md);
+    font-size: 0.95rem;
+}
+
+.step-tip strong {
+    color: var(--warning-700);
+}
+
+.steps-cta {
+    text-align: center;
+}
+
+@keyframes scrollReveal {
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@media (max-width: 768px) {
+    .step-card {
+        flex-direction: column;
+        text-align: center;
+        gap: var(--space-3);
+    }
+    
+    .step-number {
+        align-self: center;
+    }
+}
+
+/* Section 5: Tips & Variations */
+.tips-section {
+    background: linear-gradient(135deg, var(--secondary-50) 0%, var(--accent-50) 100%);
+}
+
+.tips-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--space-6);
+    margin-bottom: var(--space-8);
+}
+
+.tip-card {
+    background: white;
+    padding: var(--space-5);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    text-align: center;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeUp 0.8s ease forwards;
+    transition: all 0.3s ease;
+}
+
+.tip-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-xl);
+}
+
+.tip-card:nth-child(1) { animation-delay: 0.1s; }
+.tip-card:nth-child(2) { animation-delay: 0.2s; }
+.tip-card:nth-child(3) { animation-delay: 0.3s; }
+.tip-card:nth-child(4) { animation-delay: 0.4s; }
+
+.tip-icon {
+    font-size: 2rem;
+    margin-bottom: var(--space-3);
+}
+
+.tip-card h3 {
+    color: var(--neutral-800);
+    margin-bottom: var(--space-3);
+    font-size: 1.25rem;
+}
+
+.tip-card p {
+    color: var(--neutral-600);
+    line-height: 1.5;
+    font-size: 0.95rem;
+}
+
+.tips-cta {
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .tips-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-4);
+    }
+}

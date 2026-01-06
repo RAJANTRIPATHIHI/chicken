@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - ChickenCraft</title>
+    <link rel="stylesheet" href="styles/global.css">
+    <link rel="stylesheet" href="styles/contact.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="main-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <h2>ChickenCraft</h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="recipes.html">Recipes</a></li>
+                <li><a href="collections.html">Collections</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Persistent CTA -->
+    <div class="persistent-cta primary">
+        <button class="cta-button breathing">
+            <span>📞 Call Chef Now</span>
+        </button>
+    </div>
+
+    <!-- Section 1: Call Emphasis Header -->
+    <section class="contact-header" id="header">
+        <div class="container">
+            <div class="header-content scale-in">
+                <h1>Get Cooking Support</h1>
+                <p>Our culinary experts are here to help you master every chicken recipe</p>
+                <div class="primary-contact breathing">
+                    <div class="contact-highlight">
+                        <div class="contact-icon">📞</div>
+                        <div class="contact-info">
+                            <h2>Call Our Chef Hotline</h2>
+                            <p class="phone-number">1-800-CHICKEN</p>
+                            <p class="availability">Available 7 days a week, 9 AM - 8 PM EST</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Contact Options Grid -->
+    <section class="options-section" id="options">
+        <div class="container">
+            <h2 class="section-title">How Can We Help?</h2>
+            <div class="contact-grid">
+                <div class="contact-card stagger-fade-1">
+                    <div class="card-icon">👨‍🍳</div>
+                    <h3>Recipe Consultation</h3>
+                    <p>Get personalized advice from our professional chefs for any cooking challenge</p>
+                    <div class="card-cta">
+                        <button class="card-button">Schedule Call</button>
+                    </div>
+                </div>
+
+                <div class="contact-card stagger-fade-2">
+                    <div class="card-icon">📚</div>
+                    <h3>Cooking Classes</h3>
+                    <p>Join our virtual cooking classes and learn professional techniques from home</p>
+                    <div class="card-cta">
+                        <button class="card-button">View Classes</button>
+                    </div>
+                </div>
+
+                <div class="contact-card stagger-fade-3">
+                    <div class="card-icon">🛒</div>
+                    <h3>Ingredient Sourcing</h3>
+                    <p>Need help finding specialty ingredients? We'll guide you to the best sources</p>
+                    <div class="card-cta">
+                        <button class="card-button">Get Help</button>
+                    </div>
+                </div>
+
+                <div class="contact-card stagger-fade-4">
+                    <div class="card-icon">📖</div>
+                    <h3>Custom Recipes</h3>
+                    <p>Request personalized recipes based on your dietary needs and preferences</p>
+                    <div class="card-cta">
+                        <button class="card-button">Request Recipe</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Inquiry Form Area -->
+    <section class="form-section" id="form">
+        <div class="container">
+            <div class="form-container">
+                <div class="form-header sequential-reveal-1">
+                    <h2>Send Us a Message</h2>
+                    <p>Have a specific question? Fill out the form below and we'll get back to you within 24 hours.</p>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group sequential-reveal-2">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group sequential-reveal-3">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                    </div>
+                    <div class="form-group sequential-reveal-4">
+                        <label for="subject">Subject</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">Choose a topic</option>
+                            <option value="recipe-help">Recipe Help</option>
+                            <option value="cooking-tips">Cooking Tips</option>
+                            <option value="ingredient-questions">Ingredient Questions</option>
+                            <option value="technique-advice">Technique Advice</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group sequential-reveal-5">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" rows="6" placeholder="Tell us about your cooking challenge or question..." required></textarea>
+                    </div>
+                    <div class="form-submit sequential-reveal-6">
+                        <button type="submit" class="submit-button">Send Message</button>
+                        <p class="form-note">We typically respond within 24 hours</p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Availability & Response Strip -->
+    <section class="availability-section" id="availability">
+        <div class="container">
+            <div class="availability-strip fade-up">
+                <div class="availability-item">
+                    <div class="availability-icon">🕒</div>
+                    <div class="availability-info">
+                        <h4>Response Time</h4>
+                        <p>Email: Within 24 hours<br>Phone: Immediate</p>
+                    </div>
+                </div>
+                <div class="availability-item">
+                    <div class="availability-icon">📅</div>
+                    <div class="availability-info">
+                        <h4>Operating Hours</h4>
+                        <p>Monday - Sunday<br>9:00 AM - 8:00 PM EST</p>
+                    </div>
+                </div>
+                <div class="availability-item">
+                    <div class="availability-icon">🌍</div>
+                    <div class="availability-info">
+                        <h4>Service Area</h4>
+                        <p>North America<br>English & Spanish</p>
+                    </div>
+                </div>
+            </div>
+            <div class="availability-cta">
+                <button class="minimal-button">View FAQ</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Trust & Utility Footer -->
+    <section class="trust-section" id="trust">
+        <div class="container">
+            <div class="trust-content fade-in">
+                <div class="trust-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">10,000+</div>
+                        <div class="stat-label">Happy Cooks</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">Recipes Shared</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">15+</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">24/7</div>
+                        <div class="stat-label">Recipe Support</div>
+                    </div>
+                </div>
+                <div class="trust-message">
+                    <h3>Why Choose ChickenCraft?</h3>
+                    <p>Our team of professional chefs and culinary experts have been helping home cooks master chicken recipes for over a decade. We're committed to your cooking success.</p>
+                </div>
+                <div class="trust-cta">
+                    <button class="lowest-priority-button">Learn About Our Team</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ChickenCraft</h3>
+                    <p>Mastering chicken recipes since 2020</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="recipes.html">All Recipes</a></li>
+                        <li><a href="collections.html">Collections</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="tel:1-800-244-2536">1-800-CHICKEN</a></li>
+                        <li><a href="mailto:help@chickencraft.com">help@chickencraft.com</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/global.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+</html>

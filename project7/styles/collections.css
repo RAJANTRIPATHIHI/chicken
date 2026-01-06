@@ -1,0 +1,538 @@
+/* Collections Page Specific Styles */
+
+/* Section 1: Collection Hero Band */
+.collection-hero {
+    height: 400px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    margin-top: 70px;
+    overflow: hidden;
+}
+
+.hero-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, 
+        var(--accent-100) 0%, 
+        var(--primary-100) 50%, 
+        var(--secondary-100) 100%);
+    z-index: -2;
+    opacity: 0;
+    animation: layeredFade 1.2s ease forwards;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, 
+        rgba(249, 115, 22, 0.1) 0%, 
+        rgba(242, 128, 11, 0.05) 50%, 
+        rgba(166, 124, 82, 0.1) 100%);
+    z-index: -1;
+}
+
+.hero-content {
+    text-align: center;
+    color: var(--neutral-800);
+}
+
+.hero-content h1 {
+    margin-bottom: var(--space-3);
+    font-size: clamp(2.5rem, 5vw, 3.5rem);
+}
+
+.hero-content p {
+    font-size: 1.25rem;
+    color: var(--neutral-600);
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+@keyframes layeredFade {
+    to {
+        opacity: 1;
+    }
+}
+
+/* Section 2: Collection Overview Grid */
+.overview-section {
+    background: linear-gradient(135deg, var(--neutral-50) 0%, var(--primary-50) 100%);
+}
+
+.collection-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--space-6);
+    margin-bottom: var(--space-8);
+}
+
+.collection-card {
+    position: relative;
+    background: white;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    transition: all 0.3s ease;
+    opacity: 0;
+    transform: scale(0.95);
+    animation: staggerReveal 0.8s ease forwards;
+}
+
+.collection-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: var(--shadow-xl);
+}
+
+.collection-card.large {
+    grid-column: span 2;
+}
+
+.stagger-reveal-1 { animation-delay: 0.1s; }
+.stagger-reveal-2 { animation-delay: 0.2s; }
+.stagger-reveal-3 { animation-delay: 0.3s; }
+.stagger-reveal-4 { animation-delay: 0.4s; }
+
+.card-image {
+    position: relative;
+    height: 250px;
+    overflow: hidden;
+}
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.collection-card:hover .card-image img {
+    transform: scale(1.1);
+}
+
+.card-content {
+    padding: var(--space-5);
+}
+
+.card-content h3 {
+    color: var(--neutral-800);
+    margin-bottom: var(--space-2);
+    font-size: 1.5rem;
+}
+
+.card-content p {
+    color: var(--neutral-600);
+    margin-bottom: var(--space-3);
+    line-height: 1.5;
+}
+
+.card-stats {
+    display: flex;
+    gap: var(--space-3);
+    font-size: 0.9rem;
+    color: var(--neutral-500);
+}
+
+.card-stats span {
+    background: var(--neutral-100);
+    padding: var(--space-1) var(--space-2);
+    border-radius: var(--radius-sm);
+}
+
+.card-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.collection-card:hover .card-overlay {
+    opacity: 1;
+}
+
+.explore-btn {
+    background: white;
+    color: var(--neutral-800);
+    border: none;
+    padding: var(--space-3) var(--space-5);
+    border-radius: var(--radius-md);
+    font-weight: 600;
+    cursor: pointer;
+    transform: translateY(10px);
+    transition: transform 0.3s ease;
+}
+
+.collection-card:hover .explore-btn {
+    transform: translateY(0);
+}
+
+.overview-cta {
+    text-align: center;
+}
+
+@keyframes staggerReveal {
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@media (max-width: 768px) {
+    .collection-card.large {
+        grid-column: span 1;
+    }
+    
+    .card-image {
+        height: 200px;
+    }
+}
+
+/* Section 3: Themed Recipe Rows */
+.themed-section {
+    background: white;
+}
+
+.themed-row {
+    margin-bottom: var(--space-12);
+}
+
+.row-title {
+    color: var(--neutral-800);
+    margin-bottom: var(--space-6);
+    font-size: 2rem;
+    text-align: center;
+}
+
+.recipe-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--space-6);
+    margin-bottom: var(--space-6);
+}
+
+.recipe-card-horizontal {
+    display: flex;
+    background: white;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    transition: all 0.3s ease;
+    opacity: 0;
+    animation: alternatingSlide 0.8s ease forwards;
+}
+
+.recipe-card-horizontal:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-xl);
+}
+
+.alternating-slide-1 .recipe-card-horizontal:nth-child(odd) {
+    animation-delay: 0.1s;
+    transform: translateX(-30px);
+}
+
+.alternating-slide-1 .recipe-card-horizontal:nth-child(even) {
+    animation-delay: 0.2s;
+    transform: translateX(30px);
+}
+
+.alternating-slide-2 .recipe-card-horizontal:nth-child(odd) {
+    animation-delay: 0.1s;
+    transform: translateX(30px);
+}
+
+.alternating-slide-2 .recipe-card-horizontal:nth-child(even) {
+    animation-delay: 0.2s;
+    transform: translateX(-30px);
+}
+
+.recipe-card-horizontal .card-image {
+    width: 120px;
+    height: 120px;
+    flex-shrink: 0;
+}
+
+.recipe-card-horizontal .card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.recipe-card-horizontal:hover .card-image img {
+    transform: scale(1.1);
+}
+
+.recipe-card-horizontal .card-content {
+    padding: var(--space-4);
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.recipe-card-horizontal h4 {
+    color: var(--neutral-800);
+    margin-bottom: var(--space-2);
+    font-size: 1.25rem;
+}
+
+.recipe-card-horizontal p {
+    color: var(--neutral-600);
+    margin-bottom: var(--space-2);
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+.cook-time {
+    font-size: 0.85rem;
+    color: var(--primary-600);
+    font-weight: 500;
+    background: var(--primary-100);
+    padding: var(--space-1) var(--space-2);
+    border-radius: var(--radius-sm);
+    align-self: flex-start;
+}
+
+.row-cta {
+    text-align: center;
+}
+
+@keyframes alternatingSlide {
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@media (max-width: 768px) {
+    .recipe-card-horizontal {
+        flex-direction: column;
+    }
+    
+    .recipe-card-horizontal .card-image {
+        width: 100%;
+        height: 150px;
+    }
+}
+
+/* Section 4: Comparison Panels */
+.comparison-section {
+    background: linear-gradient(135deg, var(--secondary-50) 0%, var(--primary-50) 100%);
+}
+
+.comparison-panels {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-6);
+    margin-bottom: var(--space-8);
+    opacity: 0;
+    animation: synchronizedReveal 1s ease forwards;
+}
+
+.comparison-panel {
+    background: white;
+    padding: var(--space-6);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.comparison-panel:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-xl);
+    z-index: 2;
+}
+
+.panel-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: var(--space-4);
+    padding-bottom: var(--space-3);
+    border-bottom: 2px solid var(--primary-200);
+}
+
+.panel-header h3 {
+    color: var(--neutral-800);
+    font-size: 1.5rem;
+    margin: 0;
+}
+
+.panel-icon {
+    font-size: 2rem;
+}
+
+.comparison-list {
+    list-style: none;
+    margin-bottom: var(--space-4);
+}
+
+.comparison-list li {
+    padding: var(--space-2) 0;
+    color: var(--neutral-600);
+    position: relative;
+    padding-left: var(--space-4);
+}
+
+.comparison-list li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--success-500);
+    font-weight: bold;
+}
+
+.panel-stats {
+    background: var(--neutral-50);
+    padding: var(--space-3);
+    border-radius: var(--radius-md);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+}
+
+.panel-stats span {
+    font-size: 0.9rem;
+    color: var(--neutral-600);
+}
+
+.comparison-cta {
+    text-align: center;
+}
+
+.subtle-motion {
+    animation: subtleMotion 6s infinite;
+}
+
+@keyframes synchronizedReveal {
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes subtleMotion {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.01); }
+}
+
+@media (max-width: 768px) {
+    .comparison-panels {
+        grid-template-columns: 1fr;
+        gap: var(--space-4);
+    }
+}
+
+/* Section 5: Visual Divider Gallery */
+.gallery-section {
+    background: linear-gradient(135deg, var(--accent-50) 0%, var(--primary-50) 100%);
+}
+
+.gallery-strip {
+    display: flex;
+    gap: var(--space-4);
+    overflow-x: auto;
+    padding: var(--space-4) 0;
+    margin-bottom: var(--space-8);
+    opacity: 0;
+    animation: fadeIn 1s ease forwards;
+}
+
+.gallery-item {
+    position: relative;
+    min-width: 250px;
+    height: 300px;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    transition: all 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-xl);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+.gallery-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+    color: white;
+    padding: var(--space-4);
+    transform: translateY(100%);
+    transition: transform 0.3s ease;
+}
+
+.gallery-item:hover .gallery-overlay {
+    transform: translateY(0);
+}
+
+.gallery-overlay span {
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.gallery-overlay-cta {
+    text-align: center;
+    position: relative;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+
+/* Scrollbar Styling for Gallery */
+.gallery-strip::-webkit-scrollbar {
+    height: 8px;
+}
+
+.gallery-strip::-webkit-scrollbar-track {
+    background: var(--neutral-200);
+    border-radius: 4px;
+}
+
+.gallery-strip::-webkit-scrollbar-thumb {
+    background: var(--primary-400);
+    border-radius: 4px;
+}
+
+.gallery-strip::-webkit-scrollbar-thumb:hover {
+    background: var(--primary-500);
+}
+
+@media (max-width: 768px) {
+    .gallery-item {
+        min-width: 200px;
+        height: 250px;
+    }
+}
